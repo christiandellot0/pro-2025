@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ajouter une section</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <%- include('../partials/header') %>
+  <%- include('../partials/nav') %>
+
+  <main class="container">
+    <h2>Ajouter une section au cahier de charges</h2>
+    <form action="/add" method="post" class="form">
+      <label for="titre">Titre</label>
+      <input id="titre" name="titre" required />
+
+      <label for="contenu">Contenu</label>
+      <textarea id="contenu" name="contenu" rows="6" required></textarea>
+
+      <button type="submit">Ajouter</button>
+    </form>
+  </main>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>

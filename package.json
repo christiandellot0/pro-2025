@@ -1,0 +1,15 @@
+{
+  "name": "cahier-de-charge",
+  "version": "1.0.0",
+  "description": "Application Express + EJS pour présenter un cahier de charges",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Céleste",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
